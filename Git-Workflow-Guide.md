@@ -25,6 +25,7 @@ Prefix | Description
 `refactor `| A code change that neither fixes a bug or adds a feature
 `perf `| A code change that improves
 `test `| Add tests
+`AD`| Implementation of architectural design
 
 Example of a commit: `feature: Added navigation components for home view`
 
